@@ -1,41 +1,21 @@
 const skills = document.querySelectorAll('.skill-box');
 const descricao = document.querySelector('.texto');
 const sobreSkill = [
-                    '<p>HTML</p> <br> <p>$> É uma linguagem de marcação utilizada na construção de páginas na Web.</p> <br>',
-                    '<p>CSS</p> <br> <p>$> É um mecanismo para adicionar estilo a um documento web.</p> <br>',
-                    '<p>JavaScript</p> <br> <p>$> É uma linguagem de programação. Juntamente com HTML e CSS, é uma das três principais tecnologias da web.</p> <br>',
-                    '<p>Git</p> <br> <p>$> É um sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.</p> <br>',
-                    '<p>Github</p> <br> <p>$> É uma plataforma de hospedagem de código-fonte e arquivos com controle de versão usando o Git. </p> <br>',
-					'<p>Java</p> <br> <p>$> É uma Linguagem de Programação Orientada a Objetos Multiplataforma. </p> <br>',
-					'<p>SQL</p> <br> <p>$> É uma é uma linguagem padrão para trabalhar com bancos de dados relacionais. </p> <br>',
-					'<p>MySQL</p> <br> <p>$> É um sistema de gerenciamento de banco de dados, que utiliza a linguagem SQL como interface.</p> <br>'
-]
-const dataInicio = [
-                    (new Date(2021, 10, 1)).getTime(), // 0
-                    (new Date(2021, 10, 1)).getTime(), // 1
-                    (new Date(2022, 0, 1)).getTime(), // 2
-                    (new Date(2022, 3, 1)).getTime(), // 3
-                    (new Date(2022, 3, 1)).getTime(), // 4
-                    (new Date(2022, 1, 1)).getTime(), // 5
-                    (new Date(2021, 11, 1)).getTime(), // 6
-                    (new Date(2021, 11, 1)).getTime(), // 7
-                    ]
-const dataHoje = (new Date()).getTime();
+	'<p>Java</p> <br> <p>$> Linguagem principal do meu trabalho desde 2023, em sistemas corporativos, legados e microsserviços.</p> <br>',
+	'<p>Spring Boot</p> <br> <p>$> Framework que uso para construir APIs REST e microsserviços, com Spring Security, JWT e Spring Data JPA.</p> <br>',
+	'<p>PostgreSQL</p> <br> <p>$> Banco relacional usado nos meus projetos e na sustentação de sistemas, com Flyway para versionamento de schema.</p> <br>',
+	'<p>MySQL</p> <br> <p>$> Banco relacional utilizado no sistema de emissão de CT-e e em projetos back-end.</p> <br>',
+	'<p>Git</p> <br> <p>$> Controle de versão do meu dia a dia, com branches, commits e revisão de código.</p> <br>',
+	'<p>GitHub</p> <br> <p>$> Onde ficam meus projetos, como o TrackFlow, e pipelines de CI/CD com GitHub Actions.</p> <br>',
+	'<p>Docker</p> <br> <p>$> Containerização de aplicações e ambientes de teste, incluindo Testcontainers.</p> <br>',
+	'<p>APIs REST</p> <br> <p>$> Construção e integração de APIs, com documentação em Swagger/OpenAPI e testes automatizados.</p> <br>'
+];
 
-skills.forEach(  (elemento, index) => {
-    let index1 = index;
-    let elemento1 = elemento;
-    elemento.addEventListener('mouseover', (evento) => {
-        let tempo = 'mês';
-        let tempoDeExperiencia = Math.round((dataHoje-dataInicio[index1])/(1000*60*60*24*30));
-        if (tempoDeExperiencia > 1) tempo = 'meses'
-        descricao.innerHTML = `<p>${sobreSkill[index1]} </p>` ;
-    } )
-    elemento.addEventListener('mouseout', (evento, elemento,) => {
-        descricao.innerHTML = '$> Aguardando...';
-    } )
-} );
-
-
-
-
+skills.forEach((elemento, index) => {
+	elemento.addEventListener('mouseover', () => {
+		descricao.innerHTML = sobreSkill[index];
+	});
+	elemento.addEventListener('mouseout', () => {
+		descricao.innerHTML = '$> Aguardando...';
+	});
+});

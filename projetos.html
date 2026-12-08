@@ -1,228 +1,106 @@
 <!DOCTYPE html>
-<html Lang = "pt-BR">
-    <html>
-        <head>
+<html lang="pt-BR">
+<head>
+	<title>Diego Tenório - Projetos</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+	<meta name="author" content="Diego Tenório">
+	<meta name="description" content="Projetos back-end Java de José Diego Tenório">
+	<meta name="keywords" content="portfolio, backend, Java, Spring Boot, projetos">
+	<link rel="stylesheet" href="assets/css/projetos.css"/>
+	<link rel="stylesheet" href="assets/css/footer.css"/>
+	<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+	<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+	<header><object width="100%" height="100%" data="barra_menu.html"></object></header>
+	<main>
+		<div class="projetos">
+			<h2 class="titulo" data-anime="down">Projetos</h2>
+			<div class="projetos-cards">
 
-<title>Diego Tenório - Projetos</title>
-		
-        <meta charset="UTF-8">
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-		<meta name="author" content="Diego Tenório"> 
-		<meta name="description" content="Portfólio do desenvolvedor Full-stack  José Diego Tenório"> 
-		<meta name="keywords" content="portfolio, html, front-end, desenvolvimento, css, javascrip, backend, Java, Python, dev, desenvolvedor">		
-		<link rel="stylesheet" href="assets/css/projetos.css"/>	
-		<link rel="stylesheet" href="assets/css/footer.css"/>		
-		<script src="https://kit.fontawesome.com/ef2c46f17f.js" crossorigin="anonymous"></script>
-		<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-		<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>		
-		<script src="https://kit.fontawesome.com/3df637a2f2.js" crossorigin="anonymous"></script>
-		
-		</head>
-		
-		<body>
-	
-			<!-- importando cabeçalho -->
-			<header> <object width="100%" height="100%" data="barra_menu.html"></object> </header>
-			
-			<main>
-			
-			
-        <div class="projetos">
-		
-          <h2 class="titulo" data-anime="down">Projetos</h2>
-		  
-          <!-- área de cards -->
-		  <div class="projetos-cards" >
-            
-			<!-- card petshop petit -->
-			<div class="card-container petshop-petit" data-anime="left">
-			
-			<div class="card-superior">
-				
-			<div class="left">
-			<div class="card petshop-petit" >	
-             		
-				<image class="card-foto" src="assets/imagens/cards/petshop_petit.png" alt="Print do projeto Petshop Petit"  >
-            </div>
-			</div>
-			<div class="right">
-			<div class="textos">
-			<h1 class="card-titulo"> Petshop Petit</h1>
-			<p class="card-descricao">Página de uma petshop criada com o intuito de estudar desenvolvimento web.</p>	
-			
-			<div class="atributos">
-			<ion-icon name="globe-outline" class="web"></ion-icon>
-			<label class="num">001</label>
-			<label class="front">Front-End</label></div>
-			</div>
-			</div>
-			</div>
-			
-			<div class="tecnologias">
-			  <div class="card-tec html">HTML</div>
-              <div class="card-tec css">CSS</div>
-              <div class="card-tec javascript">JavaScript</div>
-			  </div>
-			  
-			  <div class="card-links">
-                 <a href="https://github.com/tjdiegoss/PetshopPetit" target="_blank"><i class="fab fa-github"></i></a>
-                 <a href="http://petshop-petit-tjdiego.vercel.app/" target="_blank"><i class="fas fa-link"></i></a>
-              </div>
-			  
-			</div>
-			
-			<!-- modelo card web -->
-			
-			<!-- modelo card desktop-->
-			<div class="card-container" data-anime="right">
-			
-			<div class="card-superior">
-			
-			<div class="left">
-			<div class="card ">	
-             					 
-				<image class="card-foto" src="assets/imagens/cards/card_breve.png" alt=""  >
-            </div>
-			</div>
-			
-			<div class="right">
-			<div class="textos">
-			<h1 class="card-titulo"> Título </h1>
-			<p class="card-descricao"> Em breve novos projetos por aqui!!! </p>	
-			</div>
-			
-			<div class="atributos">
-			<ion-icon name="desktop-outline"></ion-icon>
-			<label class="num">002</label>
-			<label class="back">Back-End</label></div>
-			
-			</div>
-			</div>
-			
-			<div class="tecnologias">
-			  <div class="card-tec html">NONE</div>
-              <div class="card-tec css">NONE</div>
-              <div class="card-tec javascript">NONE</div>
-			  </div>
-			  
-			  <div class="card-links">
-                 <a href="https://github.com/tjdiegoss/" target="_blank"><i class="fab fa-github"></i></a>
-                 <a href="" target="_blank"><i class="fas fa-link"></i></a>
-              </div>
-			  
-			</div>
+				<div class="card-container" data-anime="left">
+					<div class="card-superior">
+						<div class="left"><div class="card"><img class="card-foto" src="assets/imagens/fundo_projetos.jpg" alt="Imagem ilustrativa do projeto TrackFlow Auth Service"></div></div>
+						<div class="right"><div class="textos">
+							<h1 class="card-titulo">TrackFlow Auth Service</h1>
+							<p class="card-descricao">Serviço de autenticação e autorização com JWT e refresh token, PostgreSQL, Flyway, OpenAPI, Testcontainers e Docker.</p>
+							<div class="atributos"><ion-icon name="server-outline"></ion-icon><label class="num">001</label><label class="back">Back-End</label></div>
+						</div></div>
+					</div>
+					<div class="tecnologias">
+						<div class="card-tec">Java 21</div>
+						<div class="card-tec">Spring Boot</div>
+						<div class="card-tec">Spring Security</div>
+					</div>
+					<div class="card-links">
+						<a href="https://github.com/tenoriodiego/trackflow-auth-service" target="_blank" rel="noopener" aria-label="TrackFlow Auth Service no GitHub"><ion-icon name="logo-github"></ion-icon></a>
+					</div>
+				</div>
 
-			
-			<!-- modelo card dashboard -->
-			<div class="card-container escondido" data-anime="left">
-			
-			<div class="card-superior">
-			
-			<div class="left">
-			<div class="card ">	
-             	
-				 <image class="card-foto" src="assets/imagens/cards/card_breve.png" alt=""  >
-            </div>
-			</div>
-			
-			<div class="right">
-			<div class="textos">
-			<h1 class="card-titulo"> Título </h1>
-			<p class="card-descricao"> Em breve novos projetos por aqui!!! </p>	
-			</div>
-			
-			<div class="atributos">
-			<ion-icon name="stats-chart-outline"></ion-icon>
-			<label class="num">003</label>
-			<label class="dash">Dashboard</label></div>
-			
-			</div>
-			</div>
-			
-			<div class="tecnologias">
-			  <div class="card-tec html">NONE</div>
-              <div class="card-tec css">NONE</div>
-              <div class="card-tec javascript">NONE</div> 
-			  </div>
-			  
-			  <div class="card-links">
-                 <a href="https://github.com/tjdiegoss/" target="_blank"><i class="fab fa-github"></i></a>
-                 <a href="" target="_blank"><i class="fas fa-link"></i></a>
-              </div>
-			  
-			</div>
-			
-			<!-- modelo card bot -->
-			<div class="card-container escondido" data-anime="right">
-			
-			<div class="card-superior">
-			
-			<div class="left">
-			<div class="card ">	
-             	
-				 <image class="card-foto" src="assets/imagens/cards/card_breve.png" alt=""  >
-            </div>
-			</div>
-			
-			<div class="right">
-			<div class="textos">
-			<h1 class="card-titulo"> Título </h1>
-			<p class="card-descricao"> Em breve novos projetos por aqui!!! </p>	
-			</div>
-			
-			<div class="atributos">
-			<i class="fa-solid fa-robot"></i>
-			
-			<label class="num">004</label>
-			<label class="bot">Bot</label></div>
-			
-			</div>
-			</div>
-			
-			<div class="tecnologias">
-			 <div class="card-tec html">NONE</div>
-              <div class="card-tec css">NONE</div>
-              <div class="card-tec javascript">NONE</div> 
-			  </div>
-			  
-			  <div class="card-links">
-                 <a href="https://github.com/tjdiegoss/" target="_blank"><i class="fab fa-github"></i></a>
-                 <a href="" target="_blank"><i class="fas fa-link"></i></a>
-              </div>
-			  
-			</div>
-            
-			<!--  -->
-          </div>
+				<div class="card-container" data-anime="right">
+					<div class="card-superior">
+						<div class="left"><div class="card"><img class="card-foto" src="assets/imagens/fundo_inicio.jpg" alt="Imagem ilustrativa do projeto TrackFlow Order Service"></div></div>
+						<div class="right"><div class="textos">
+							<h1 class="card-titulo">TrackFlow Order Service</h1>
+							<p class="card-descricao">Serviço de pedidos com clientes, endereços, histórico de status, código de rastreamento, regras de transição, paginação, Flyway e testes automatizados.</p>
+							<div class="atributos"><ion-icon name="server-outline"></ion-icon><label class="num">002</label><label class="back">Back-End</label></div>
+						</div></div>
+					</div>
+					<div class="tecnologias">
+						<div class="card-tec">Java</div>
+						<div class="card-tec">Spring Boot</div>
+						<div class="card-tec">PostgreSQL</div>
+					</div>
+					<div class="card-links">
+						<a href="https://github.com/tenoriodiego/trackflow-order-service" target="_blank" rel="noopener" aria-label="TrackFlow Order Service no GitHub"><ion-icon name="logo-github"></ion-icon></a>
+					</div>
+				</div>
 
-          <!-- botão ver mais -->
-		  <div class="ver-mais" >
-            <button class="ver" >Ver mais</button>
-            
-          </div>
-        </div>
-    
-			
-			</main>
-        
-		
-		
-		</body>
-		
-		
-		
-		<!-- importando rodapé -->
-		<footer> 
-			
-			
-			<object width="100%" height="100%" data="footer.html"></object> 
-			
-			</footer>
-				
-				<!-- scripts -->
-				<script src="assets/javascript/simple-anime.js"></script>
-				<script src="assets/javascript/ver-mais.js"></script>
-		
-		
-		</html>
+				<div class="card-container escondido" data-anime="left">
+					<div class="card-superior">
+						<div class="left"><div class="card"><img class="card-foto" src="assets/imagens/fundo_skills.jpg" alt="Imagem ilustrativa do projeto Desafio Preço Justo"></div></div>
+						<div class="right"><div class="textos">
+							<h1 class="card-titulo">Desafio Preço Justo</h1>
+							<p class="card-descricao">Projeto back-end Java desenvolvido como desafio técnico, com foco em regras de negócio e APIs.</p>
+							<div class="atributos"><ion-icon name="server-outline"></ion-icon><label class="num">003</label><label class="back">Back-End</label></div>
+						</div></div>
+					</div>
+					<div class="tecnologias">
+						<div class="card-tec">Java</div>
+						<div class="card-tec">Spring Boot</div>
+						<div class="card-tec">APIs REST</div>
+					</div>
+					<div class="card-links">
+						<a href="https://github.com/tenoriodiego/desafio-preco-justo" target="_blank" rel="noopener" aria-label="Desafio Preço Justo no GitHub"><ion-icon name="logo-github"></ion-icon></a>
+					</div>
+				</div>
+
+				<div class="card-container escondido" data-anime="right">
+					<div class="card-superior">
+						<div class="left"><div class="card"><img class="card-foto" src="assets/imagens/fundo_conhecimentos.jpg" alt="Imagem ilustrativa do projeto CEP Consumer API"></div></div>
+						<div class="right"><div class="textos">
+							<h1 class="card-titulo">CEP Consumer API</h1>
+							<p class="card-descricao">API de consumo e consulta de CEP, integrada a serviço externo de endereços.</p>
+							<div class="atributos"><ion-icon name="server-outline"></ion-icon><label class="num">004</label><label class="back">Back-End</label></div>
+						</div></div>
+					</div>
+					<div class="tecnologias">
+						<div class="card-tec">Java</div>
+						<div class="card-tec">Spring Boot</div>
+						<div class="card-tec">APIs REST</div>
+					</div>
+					<div class="card-links">
+						<a href="https://github.com/tenoriodiego/cep-consumer-api" target="_blank" rel="noopener" aria-label="CEP Consumer API no GitHub"><ion-icon name="logo-github"></ion-icon></a>
+					</div>
+				</div>
+
+			</div>
+			<div class="ver-mais"><button class="ver">Ver mais</button></div>
+		</div>
+	</main>
+	<footer><object width="100%" height="100%" data="footer.html"></object></footer>
+	<script src="assets/javascript/simple-anime.js"></script>
+	<script src="assets/javascript/ver-mais.js"></script>
+</body>
+</html>

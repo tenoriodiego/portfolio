@@ -1,111 +1,39 @@
-<h1 align="center">Portfólio </h1>
- 
- # Indice   
-  
- - [Projeto](#projeto)  
- - [Tecnologias Utilizadas](#tecnologias-utilizadas)  
- - [Screenshots](#screenshots)  
- - [Como baixar o projeto](#como-baixar-o-projeto)  
- - [Como contribuir](#como-contribuir)  
- - [Licença](#licença)  
-  
-  
- ---  
-  
- ## Projeto   
- Site Portfólio de programador, onde ficarão expostos os meus projetos pessoais na área de desenvolvimento, meu progresso nos estudos e as minhas experiências profissionais. 
-  <p align="center"> <image title="" aria-hidden="true" src=".github/tela_inicial.gif" /></p>
-<p align="center">GIF da tela inicial do projeto na versão para desktop </p>  
-  
- --- 
-  
- ## Tecnologias Utilizadas   
-  
- Esse projeto foi desenvolvido utilizando as seguintes tecnologias: 
-  
- - [HTML](http://www.w3.org/html)  
-  
- - [CSS](http://www.w3.org/css)  
-  
- - [JavaScript](http://developer.mozilla.org)  
-  
- ---  
-  
- ## Screenshots    
-  
-  <p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_home.png" /></p>
-<p align="center"> Landingpage </p>  
+# Portfólio — Diego Tenório
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_sobre.png" /></p>
-<p align="center"> Sessão Sobre </p>  
+Site portfólio de José Diego Tenório, desenvolvedor back-end Java de Guarulhos/SP, com experiência desde 2023 em sistemas corporativos, legados e microsserviços.
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_skills.png" /></p>
-<p align="center"> Sessão Skills </p>  
+## Sobre
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_projetos.png" /></p>
-<p align="center"> Sessão Projetos </p>  
+O site apresenta minha trajetória profissional (Orion Lab Studio, Infox TI e Anjun Express), projetos em destaque como o TrackFlow Auth Service e o TrackFlow Order Service, formação, tecnologias e canais de contato.
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_contato.png" /></p>
-<p align="center"> Sessão Contato </p>  
+## Tecnologias do site
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_conhecimentos.png" /></p>
-<p align="center"> Sessão Conhecimentos </p>  
+- HTML
+- CSS
+- JavaScript
 
-<p align="center"> <image title="" aria-hidden="true" src=".github/screenshot_exp.png" /></p>
-<p align="center"> Sessão Experiência </p>  
-  
- ---  
-  
- ## Como baixar o projeto   
-  
- ```bash 
- # Clonar o repositório 
- $ git clone https://github.com/tjdiegoss/Portifolio.git 
-  
- # Entrar no repositório 
- $ cd Portifolio 
-  
- # Instalar as dependências 
- $ yarn install 
-  
- # Iniciar o projeto 
- $ yarn start 
-  
- ``` 
-  
- ---  
-  
- ## Como contribuir 
- <!---Se o seu README for longo ou se você tiver algum processo ou etapas específicas que deseja que os contribuidores sigam, considere a criação de um arquivo CONTRIBUTING.md separado---> 
- Para contribuir, siga estas etapas: 
-  
- 1. Bifurque este repositório. 
- 2. Crie um branch: `git checkout -b <nome_branch>`. 
- 3. Faça suas alterações e confirme-as: `git commit -m '<mensagem_commit>'` 
- 4. Envie para o branch original: `git push origin <nome_do_projeto> / <local>` 
- 5. Crie a solicitação de pull. 
-  
- Como alternativa, consulte a documentação do GitHub em [como criar uma solicitação pull](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request). 
-  
- ---  
-  
-  
- ## Tarefas 
-  
- O controle das tarefas desse projeto será realizado pelo GitHub.   
-  
- ---  
- ## Icones   
-  
- - 📦: Nova Funcionalidade  
- - 🆙: Atualização  
- - 🐞: Correção de bug  
- - 🏁: Release  
-  
- ---  
- ## Licença   
-  
- Esse projeto encontra-se sob a Licença MIT. Consulte [LICENSE](./LICENSE.md) para ver mais informações.  
-  
- ---  
- Desenvolvido por: [José Diego Tenório](https://www.github.com/tjdiegoss) 
+## Stack profissional
+
+Java, Spring Boot, Spring Security/JWT, APIs REST, PostgreSQL, MySQL, RabbitMQ, Docker, GitHub Actions, JUnit, Mockito e Testcontainers.
+
+## Como executar localmente
+
+É um site estático, sem dependências de build. Clone o repositório e abra o `index.html` no navegador, ou sirva a pasta com qualquer servidor estático:
+
+```bash
+git clone https://github.com/tenoriodiego/portifolio.git
+cd portifolio
+python3 -m http.server 8000
+```
+
+Depois acesse `http://localhost:8000`.
+
+## Contato
+
+- GitHub: https://github.com/tenoriodiego
+- LinkedIn: https://www.linkedin.com/in/tjdiegoss
+- E-mail: zediegot@gmail.com
+
+## Licença
+
+Este projeto está sob a Licença MIT. Consulte [LICENSE.md](./LICENSE.md) para mais informações.
