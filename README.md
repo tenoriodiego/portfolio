@@ -9,8 +9,10 @@ O site apresenta minha trajetória profissional (Orion Lab Studio, Infox TI e An
 ## Tecnologias do site
 
 - HTML
-- CSS
+- Tailwind CSS
 - JavaScript
+
+Site publicado em https://tenoriodiego.github.io/portifolio/
 
 ## Stack profissional
 

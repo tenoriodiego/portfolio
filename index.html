@@ -1,110 +1,205 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-	<title>Diego Tenório - Portfólio - Home</title>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-	<meta name="author" content="Diego Tenório">
-	<meta name="description" content="Portfólio do desenvolvedor back-end Java José Diego Tenório">
-	<meta name="keywords" content="portfolio, backend, Java, Spring Boot, APIs REST, microsserviços, desenvolvedor">
-	<link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diego Tenório — Desenvolvedor Back-End Java</title>
+  <meta name="description" content="Portfólio de José Diego Tenório, desenvolvedor back-end Java com experiência em Spring Boot, APIs REST, microsserviços e sistemas corporativos." />
+  <meta name="author" content="José Diego Tenório" />
+  <meta property="og:title" content="Diego Tenório — Desenvolvedor Back-End Java" />
+  <meta property="og:description" content="Spring Boot, APIs REST, microsserviços, testes automatizados e sistemas corporativos." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-system", "system-ui", "sans-serif"] },
+          colors: { ink: "#0b1220", panel: "#111a2e", accent: "#34d399" },
+          boxShadow: { soft: "0 20px 50px rgba(0,0,0,.35)" }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { background: radial-gradient(900px 500px at 85% -10%, rgba(52,211,153,.18), transparent 60%), radial-gradient(700px 420px at -10% 20%, rgba(59,130,246,.16), transparent 55%), #0b1220; }
+    .glass { background: rgba(17,26,46,.72); backdrop-filter: blur(14px); }
+    .card { transition: transform .2s ease, border-color .2s ease; }
+    .card:hover { transform: translateY(-3px); border-color: rgba(52,211,153,.45); }
+  </style>
 </head>
-<body>
-	<header>
-		<div class="menu-content">
-			<div class="logo"><a href="#">DiegoTenorio<span>.top</span></a></div>
-			<nav class="barra-menu">
-				<div class="mobile-menu">
-					<div class="line1"></div>
-					<div class="line2"></div>
-					<div class="line3"></div>
-				</div>
-				<ul class="lista-itens">
-					<li><a href="#home">home</a></li>
-					<li><a href="#about">sobre</a></li>
-					<li><a href="conhecimentos.html">conhecimentos</a></li>
-					<li><a href="skills.html">skills</a></li>
-					<li><a href="projetos.html">projetos</a></li>
-					<li><a href="exp.html">experiência</a></li>
-					<li><a href="contato.html">contato</a></li>
-				</ul>
-			</nav>
-		</div>
-	</header>
+<body class="min-h-screen font-sans text-slate-100 antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 glass">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Navegação principal">
+      <a href="#inicio" class="text-base font-extrabold tracking-tight sm:text-lg">Diego Tenório<span class="text-accent">.</span></a>
+      <button id="menu-button" class="rounded-lg border border-white/15 px-3 py-2 text-sm font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Menu</button>
+      <div id="menu" class="absolute inset-x-4 top-[64px] hidden flex-col gap-1 rounded-2xl border border-white/10 bg-panel p-3 shadow-soft md:static md:flex md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+        <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white md:p-0 md:hover:bg-transparent" href="#sobre">Sobre</a>
+        <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white md:p-0 md:hover:bg-transparent" href="#experiencia">Experiência</a>
+        <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white md:p-0 md:hover:bg-transparent" href="#projetos">Projetos</a>
+        <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white md:p-0 md:hover:bg-transparent" href="#skills">Skills</a>
+        <a class="rounded-lg bg-accent px-4 py-2 text-center text-sm font-bold text-slate-950 hover:bg-emerald-300" href="#contato">Contato</a>
+      </div>
+    </nav>
+  </header>
 
-	<main>
-		<section class="inicio" id="home">
-			<div class="inicio-esquerda">
-				<div class="inicio-texto">
-					<div class="linha-1">Hello, World!</div>
-					<div class="linha-2">Me chamo Diego</div>
-					<div class="linha-3">e sou desenvolvedor <span class="texto"></span></div>
-				</div>
-			</div>
-			<div class="inicio-direita">
-				<div class="desenho-container">
-					<img class="desenho" src="assets/imagens/temp4.gif" alt="Avatar de Diego Tenório" data-tilt />
-				</div>
-			</div>
-			<div class="scroll">
-				<a href="#about">
-					<p><span>Scroll Down </span><img src="assets/imagens/scroll.png" alt="Seta indicando para rolar a tela para baixo"></p>
-				</a>
-			</div>
-		</section>
+  <main id="inicio" class="mx-auto max-w-6xl px-4 pt-28 sm:px-6 sm:pt-32">
+    <section class="grid items-center gap-10 pb-16 md:grid-cols-[1.25fr_.75fr] md:pb-24">
+      <div>
+        <p class="mb-4 inline-flex rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-300">Back-end Java · Guarulhos/SP</p>
+        <h1 class="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">Construo APIs e sistemas corporativos em Java.</h1>
+        <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">Sou José Diego Tenório, desenvolvedor back-end desde 2023. Trabalho com Spring Boot, APIs REST, Spring Security/JWT, bancos relacionais, mensageria, testes automatizados, Docker e CI/CD — de sistemas legados a microsserviços.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#projetos" class="rounded-xl bg-accent px-5 py-3 text-center font-bold text-slate-950 hover:bg-emerald-300">Ver projetos</a>
+          <a href="https://github.com/tenoriodiego" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 text-center font-bold hover:border-emerald-400/50 hover:bg-white/5">GitHub</a>
+          <a href="https://www.linkedin.com/in/tjdiegoss" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 text-center font-bold hover:border-emerald-400/50 hover:bg-white/5">LinkedIn</a>
+        </div>
+        <dl class="mt-10 grid grid-cols-3 gap-3 text-center sm:max-w-lg">
+          <div class="rounded-2xl border border-white/10 bg-white/[.03] p-3"><dt class="text-[11px] uppercase tracking-wider text-slate-400">Experiência</dt><dd class="mt-1 font-extrabold">desde 2023</dd></div>
+          <div class="rounded-2xl border border-white/10 bg-white/[.03] p-3"><dt class="text-[11px] uppercase tracking-wider text-slate-400">Stack</dt><dd class="mt-1 font-extrabold">Java + Spring</dd></div>
+          <div class="rounded-2xl border border-white/10 bg-white/[.03] p-3"><dt class="text-[11px] uppercase tracking-wider text-slate-400">Foco</dt><dd class="mt-1 font-extrabold">APIs REST</dd></div>
+        </dl>
+      </div>
+      <div class="mx-auto w-full max-w-sm">
+        <img src="assets/imagens/selfie.jpg" alt="Foto de José Diego Tenório" class="aspect-[4/5] w-full rounded-[2rem] border border-white/10 object-cover shadow-soft" />
+      </div>
+    </section>
 
-		<section class="sobre" id="about">
-			<div class="sobre-esquerda">
-				<div class="sobre-esquerda-container">
-					<img class="sobre-foto" src="assets/imagens/selfie.jpg" alt="Foto de Diego Tenório" data-anime="left">
-				</div>
-			</div>
-			<div class="sobre-direita">
-				<h1 class="titulo" data-anime="down">Sobre Mim</h1>
-				<div class="sobre-texto" data-anime="right">
-					<p class="p-1">Olá, me chamo José Diego Tenório, sou de Guarulhos/SP e formado em Licenciatura em Computação pela UPE. Desde 2023 trabalho com desenvolvimento e sustentação de sistemas corporativos em Java.</p>
-					<p class="p-2">Minha atuação é em <b>back-end Java</b>, com Spring Boot, APIs REST, Spring Security/JWT, bancos relacionais, mensageria, testes automatizados, Docker e CI/CD. Já trabalhei com emissão de CT-e, sistema jurídico PJe, sistema legado de relatórios e microsserviços.</p>
-					<p class="p-3">Na seção <a href="projetos.html">Projetos</a> estão meus trabalhos em destaque, como o TrackFlow. Em <a href="exp.html">Experiência</a> conto minha trajetória profissional e em <a href="skills.html">Skills</a>, as tecnologias que uso no dia a dia.</p>
-				</div>
-				<div class="sobre-btns" id="contato">
-					<a href="projetos.html">
-						<div class="sobre-btn curriculo">
-							<img src="./assets/imagens/download_nuvem.png" alt="" />
-							<p>Projetos</p>
-						</div>
-					</a>
-					<a href="https://www.linkedin.com/in/tjdiegoss/" target="_blank" rel="noopener">
-						<div class="sobre-btn linkedin">
-							<img src="./assets/imagens/linkedin.png" alt="" />
-							<p>LinkedIn</p>
-						</div>
-					</a>
-					<a href="https://github.com/tenoriodiego" target="_blank" rel="noopener">
-						<div class="sobre-btn github">
-							<img src="./assets/imagens/github_icon.png" alt="" />
-							<p>GitHub</p>
-						</div>
-					</a>
-					<a href="mailto:zediegot@gmail.com?subject=Diego,%20vim%20pelo%20seu%20portf%C3%B3lio!" target="_blank" rel="noopener">
-						<div class="sobre-btn email">
-							<img src="./assets/imagens/email.png" alt="" />
-							<p>E-mail</p>
-						</div>
-					</a>
-				</div>
-			</div>
-		</section>
+    <section id="sobre" class="scroll-mt-24 border-t border-white/10 py-14 sm:py-20">
+      <div class="grid gap-8 md:grid-cols-[.8fr_1.2fr]">
+        <h2 class="text-3xl font-extrabold tracking-tight">Sobre</h2>
+        <div class="space-y-4 leading-relaxed text-slate-300">
+          <p>Formado em Licenciatura em Computação pela Universidade de Pernambuco (UPE) e técnico em Informática pelo Instituto Federal de Pernambuco (IFPE), atuo no desenvolvimento e na sustentação de sistemas corporativos.</p>
+          <p>Minha trajetória inclui emissão de CT-e, sistema jurídico PJe, sistema legado de relatórios e microsserviços de autenticação, gestão de dados e avaliação de desempenho. Gosto de regras de negócio bem modeladas, testes que dão confiança para mudar o código e APIs claras de consumir.</p>
+        </div>
+      </div>
+    </section>
 
-		<footer>
-			<span>Desenvolvido por <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/tjdiegoss">José Diego Tenório</a> | Todos os direitos reservados 2026</span>
-		</footer>
-	</main>
+    <section id="experiencia" class="scroll-mt-24 border-t border-white/10 py-14 sm:py-20">
+      <h2 class="text-3xl font-extrabold tracking-tight">Experiência</h2>
+      <div class="mt-8 space-y-4">
+        <article class="card rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+            <div><h3 class="text-xl font-bold">Orion Lab Studio</h3><p class="text-sm text-emerald-300">Desenvolvedor Back-End Java · PJ Horista</p></div>
+            <span class="text-sm font-semibold text-slate-400">mai/2025 — atual</span>
+          </div>
+          <p class="mt-4 leading-relaxed text-slate-300">Sustentação de sistema legado da Claro para emissão de relatórios (Java 8, WebLogic e Oracle XE), desenvolvimento do sistema Devengado para a Hitss e implementação de microsserviços de autenticação com JWT e Spring Security, gestão de dados e avaliação de desempenho com cálculos financeiros.</p>
+        </article>
+        <article class="card rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+            <div><h3 class="text-xl font-bold">Infox TI <span class="text-base font-medium text-slate-400">(via TNX Consultoria)</span></h3><p class="text-sm text-emerald-300">Desenvolvedor Back-End Java · PJ Mensalista</p></div>
+            <span class="text-sm font-semibold text-slate-400">mar/2025 — mai/2025</span>
+          </div>
+          <p class="mt-4 leading-relaxed text-slate-300">Manutenção e sustentação do sistema legado PJe, com correção de bugs, ajustes em funcionalidades e suporte contínuo a usuários, usando Java 8, WildFly, PostgreSQL, RabbitMQ e Jira.</p>
+        </article>
+        <article class="card rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+            <div><h3 class="text-xl font-bold">Anjun Express</h3><p class="text-sm text-emerald-300">Desenvolvedor Back-End Java · CLT</p></div>
+            <span class="text-sm font-semibold text-slate-400">mar/2023 — mar/2025</span>
+          </div>
+          <p class="mt-4 leading-relaxed text-slate-300">Desenvolvimento e manutenção do sistema de emissão de CT-e, com DDD e Design Patterns, APIs REST em Spring Boot, RabbitMQ, JWT, MySQL, testes automatizados com TDD, CI/CD no GitHub Actions e deploy com Docker em Tencent Cloud.</p>
+        </article>
+      </div>
+    </section>
 
-	<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-	<script src="assets/javascript/typing.js"></script>
-	<script src="assets/javascript/vanilla-tilt.min.js"></script>
-	<script src="assets/javascript/simple-anime.js"></script>
-	<script src="assets/javascript/simple-anime-btns.js"></script>
-	<script src="assets/javascript/mobile-navbar.js"></script>
+    <section id="projetos" class="scroll-mt-24 border-t border-white/10 py-14 sm:py-20">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <h2 class="text-3xl font-extrabold tracking-tight">Projetos em destaque</h2>
+        <a class="font-semibold text-emerald-300 hover:text-emerald-200" href="https://github.com/tenoriodiego" target="_blank" rel="noopener">Todos no GitHub →</a>
+      </div>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2">
+        <article class="card flex flex-col rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300">Microsserviço</p>
+          <h3 class="mt-2 text-xl font-bold">TrackFlow Auth Service</h3>
+          <p class="mt-3 flex-1 leading-relaxed text-slate-300">Autenticação e autorização com JWT e refresh token, PostgreSQL, Flyway, OpenAPI, Testcontainers e Docker.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold"><span class="rounded-full bg-white/5 px-3 py-1">Java 21</span><span class="rounded-full bg-white/5 px-3 py-1">Spring Boot</span><span class="rounded-full bg-white/5 px-3 py-1">Spring Security</span></div>
+          <a class="mt-6 font-bold text-emerald-300 hover:text-emerald-200" href="https://github.com/tenoriodiego/trackflow-auth-service" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+        <article class="card flex flex-col rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300">Microsserviço</p>
+          <h3 class="mt-2 text-xl font-bold">TrackFlow Order Service</h3>
+          <p class="mt-3 flex-1 leading-relaxed text-slate-300">Pedidos com clientes, endereços, histórico de status, código de rastreamento, regras de transição, paginação, Flyway e testes automatizados.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold"><span class="rounded-full bg-white/5 px-3 py-1">Java</span><span class="rounded-full bg-white/5 px-3 py-1">Spring Boot</span><span class="rounded-full bg-white/5 px-3 py-1">PostgreSQL</span></div>
+          <a class="mt-6 font-bold text-emerald-300 hover:text-emerald-200" href="https://github.com/tenoriodiego/trackflow-order-service" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+        <article class="card flex flex-col rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300">Desafio técnico</p>
+          <h3 class="mt-2 text-xl font-bold">Desafio Preço Justo</h3>
+          <p class="mt-3 flex-1 leading-relaxed text-slate-300">Projeto back-end Java desenvolvido como desafio técnico, com foco em regras de negócio e APIs.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold"><span class="rounded-full bg-white/5 px-3 py-1">Java</span><span class="rounded-full bg-white/5 px-3 py-1">Spring Boot</span><span class="rounded-full bg-white/5 px-3 py-1">APIs REST</span></div>
+          <a class="mt-6 font-bold text-emerald-300 hover:text-emerald-200" href="https://github.com/tenoriodiego/desafio-preco-justo" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+        <article class="card flex flex-col rounded-3xl border border-white/10 bg-panel/80 p-5 sm:p-7">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300">Integração</p>
+          <h3 class="mt-2 text-xl font-bold">CEP Consumer API</h3>
+          <p class="mt-3 flex-1 leading-relaxed text-slate-300">API de consumo e consulta de CEP, integrada a serviço externo de endereços.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold"><span class="rounded-full bg-white/5 px-3 py-1">Java</span><span class="rounded-full bg-white/5 px-3 py-1">Spring Boot</span><span class="rounded-full bg-white/5 px-3 py-1">APIs REST</span></div>
+          <a class="mt-6 font-bold text-emerald-300 hover:text-emerald-200" href="https://github.com/tenoriodiego/cep-consumer-api" target="_blank" rel="noopener">Ver repositório →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="scroll-mt-24 border-t border-white/10 py-14 sm:py-20">
+      <h2 class="text-3xl font-extrabold tracking-tight">Skills</h2>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-3xl border border-white/10 bg-panel/80 p-5"><h3 class="font-bold text-emerald-300">Linguagens e frameworks</h3><p class="mt-3 text-sm leading-relaxed text-slate-300">Java 8+, Java 21, Spring Boot, Spring MVC, Spring Security, Hibernate/JPA, APIs REST</p></div>
+        <div class="rounded-3xl border border-white/10 bg-panel/80 p-5"><h3 class="font-bold text-emerald-300">Dados e mensageria</h3><p class="mt-3 text-sm leading-relaxed text-slate-300">PostgreSQL, MySQL, Oracle, SQL Server, RabbitMQ, Flyway</p></div>
+        <div class="rounded-3xl border border-white/10 bg-panel/80 p-5"><h3 class="font-bold text-emerald-300">Testes e qualidade</h3><p class="mt-3 text-sm leading-relaxed text-slate-300">JUnit, Mockito, Testcontainers, Spring Test, TDD, testes unitários e de integração</p></div>
+        <div class="rounded-3xl border border-white/10 bg-panel/80 p-5"><h3 class="font-bold text-emerald-300">DevOps e ferramentas</h3><p class="mt-3 text-sm leading-relaxed text-slate-300">Docker, GitHub Actions, CI/CD, Git, Jira, Swagger/OpenAPI, WebLogic, WildFly</p></div>
+      </div>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+        <div class="rounded-3xl border border-white/10 bg-white/[.03] p-5 sm:p-7">
+          <h3 class="font-bold">Formação</h3>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-slate-300">
+            <li>Licenciatura em Computação — Universidade de Pernambuco (UPE)</li>
+            <li>Técnico em Informática — Instituto Federal de Pernambuco (IFPE)</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-white/[.03] p-5 sm:p-7">
+          <h3 class="font-bold">Cursos</h3>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-slate-300">
+            <li>Orange Tech+ | Back-End Java — DIO, 87h (2023)</li>
+            <li>Banco PAN Java Developer — DIO, 104h (em andamento)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="scroll-mt-24 border-t border-white/10 py-14 sm:py-20">
+      <div class="rounded-[2rem] border border-emerald-400/20 bg-emerald-400/[.06] p-6 text-center sm:p-10">
+        <h2 class="text-3xl font-extrabold tracking-tight">Vamos conversar?</h2>
+        <p class="mx-auto mt-3 max-w-xl leading-relaxed text-slate-300">Estou em Guarulhos/SP e aberto a oportunidades em back-end Java, principalmente remotas.</p>
+        <div class="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+          <a href="mailto:zediegot@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio" class="rounded-xl bg-accent px-5 py-3 font-bold text-slate-950 hover:bg-emerald-300">Enviar e-mail</a>
+          <a href="https://www.linkedin.com/in/tjdiegoss" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 font-bold hover:bg-white/5">LinkedIn</a>
+          <a href="https://github.com/tenoriodiego" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 font-bold hover:bg-white/5">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-8">
+    <p class="mx-auto max-w-6xl px-4 text-center text-sm text-slate-400 sm:px-6">© 2026 José Diego Tenório · Desenvolvedor Back-End Java</p>
+  </footer>
+
+  <script>
+    const button = document.getElementById('menu-button');
+    const menu = document.getElementById('menu');
+    button.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      menu.classList.toggle('flex', open);
+      button.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      if (window.innerWidth < 768) {
+        menu.classList.add('hidden');
+        menu.classList.remove('flex');
+        button.setAttribute('aria-expanded', 'false');
+      }
+    }));
+  </script>
 </body>
 </html>
